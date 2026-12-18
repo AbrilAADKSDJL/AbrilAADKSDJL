@@ -7,13 +7,13 @@
 
 ---
 
-### 💻 Sobre mí
+### Sobre mí
 Soy **Abril Lezcano**, estudiante de la **Tecnicatura en Programación** en la Técnica 7.  
 Me apasiona el desarrollo de software, la lógica de programación y el aprendizaje constante.  
 Actualmente trabajo con **C#**, **React**, **SQL Server** y **PostgreSQL**, creando proyectos prácticos para mejorar mis habilidades y experiencia.
 
-📚 Me gusta desarrollar **backend** para construir aplicaciones completas y bien estructuradas.  
-💡 Mi objetivo es seguir creciendo como desarrolladora y trabajar en proyectos que generen impacto.
+Me gusta desarrollar **backend** para construir aplicaciones completas y bien estructuradas.  
+Mi objetivo es seguir creciendo como desarrolladora y trabajar en proyectos que generen impacto.
 
 ---
 
@@ -24,7 +24,7 @@ Actualmente trabajo con **C#**, **React**, **SQL Server** y **PostgreSQL**, crea
 
 ---
 
-### 📊 Mis estadísticas
+### Mis estadísticas
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=abrillezcano&show_icons=true&theme=radical" height="160" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abrillezcano&layout=compact&theme=radical" height="160" />
@@ -32,7 +32,7 @@ Actualmente trabajo con **C#**, **React**, **SQL Server** y **PostgreSQL**, crea
 
 ---
 
-### 🌐 Contactame
+### Contactame
 <p align="center">
   <a href="mailto:lezcanoabril896@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
@@ -47,7 +47,7 @@ Actualmente trabajo con **C#**, **React**, **SQL Server** y **PostgreSQL**, crea
 
 ---
 
-### 🧠 En constante aprendizaje
+### En constante aprendizaje
 <p align="center">
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTBmZzQ5aHM0MHZ0ZjVxb2kzMTB5MHl0Mm82MTRqdm9rcXoxaXowaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13HBDT4QSTpveU/giphy.gif" width="400" alt="gato programando">
 </p>
@@ -58,6 +58,6 @@ Actualmente profundizando en:
 
 ---
 
-⭐ **Gracias por visitar mi perfil**  
+ **Gracias por visitar mi perfil**  
 
 
